@@ -1,4 +1,4 @@
-# Olá, me Cristine Carvalho Soares
+# Olá, sou Cristine Carvalho Soares
  
 Estudante de Ciência da Computação (Uninter, conclusão prevista para junho de 2028), com foco em **análise de dados**. Gosto de transformar dados públicos em respostas claras para perguntas de negócio e tenho interesse especial pelo setor financeiro.
  
