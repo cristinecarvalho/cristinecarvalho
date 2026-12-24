@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/cristineecarvalho"><img src="https://img.shields.io/badge/LinkedIn-43304f?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:cristinecsoares@gmail.com"><img src="https://img.shields.io/badge/E--mail-8a5a78?style=for-the-badge" alt="E-mail"></a>
+  <a href="https://linkedin.com/in/cristineecarvalho"><img src="https://img.shields.io/badge/LinkedIn-0b0b0c?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:cristinecsoares@gmail.com"><img src="https://img.shields.io/badge/E--mail-55555a?style=for-the-badge" alt="E-mail"></a>
 </p>
 
 Olá! Sou estudante de Ciência da Computação (Uninter, conclusão prevista para junho de 2028), com foco em **análise de dados**. Gosto de transformar dados públicos em respostas claras para perguntas de negócio e tenho interesse especial pelo setor financeiro.
@@ -31,15 +31,15 @@ As taxas médias mensais variaram de **1,29% a 21,64%** entre as instituições,
 
 ## ✦ Ferramentas
 
-![Python](https://img.shields.io/badge/Python-43304f?style=flat-square&logo=python&logoColor=f3e6ec)
-![pandas](https://img.shields.io/badge/pandas-43304f?style=flat-square&logo=pandas&logoColor=f3e6ec)
-![NumPy](https://img.shields.io/badge/NumPy-43304f?style=flat-square&logo=numpy&logoColor=f3e6ec)
-![MySQL](https://img.shields.io/badge/MySQL-6b4a63?style=flat-square&logo=mysql&logoColor=f3e6ec)
-![SQLite](https://img.shields.io/badge/SQLite-6b4a63?style=flat-square&logo=sqlite&logoColor=f3e6ec)
-![Excel](https://img.shields.io/badge/Excel-8a5a78?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-8a5a78?style=flat-square)
-![Git](https://img.shields.io/badge/Git-43304f?style=flat-square&logo=git&logoColor=f3e6ec)
-![GitHub](https://img.shields.io/badge/GitHub-43304f?style=flat-square&logo=github&logoColor=f3e6ec)
+![Python](https://img.shields.io/badge/Python-0b0b0c?style=flat-square&logo=python&logoColor=ffffff)
+![pandas](https://img.shields.io/badge/pandas-0b0b0c?style=flat-square&logo=pandas&logoColor=ffffff)
+![NumPy](https://img.shields.io/badge/NumPy-0b0b0c?style=flat-square&logo=numpy&logoColor=ffffff)
+![MySQL](https://img.shields.io/badge/MySQL-2b2b2e?style=flat-square&logo=mysql&logoColor=ffffff)
+![SQLite](https://img.shields.io/badge/SQLite-2b2b2e?style=flat-square&logo=sqlite&logoColor=ffffff)
+![Excel](https://img.shields.io/badge/Excel-55555a?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-55555a?style=flat-square)
+![Git](https://img.shields.io/badge/Git-0b0b0c?style=flat-square&logo=git&logoColor=ffffff)
+![GitHub](https://img.shields.io/badge/GitHub-0b0b0c?style=flat-square&logo=github&logoColor=ffffff)
 
 ## ✦ Estudando agora
 
