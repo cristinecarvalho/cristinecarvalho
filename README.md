@@ -43,6 +43,6 @@ As taxas médias mensais variaram de **1,29% a 21,64%** entre as instituições,
 
 ## ✦ Estudando agora
 
-SQL/MySQL · Python (estruturas de dados e funções) · estatística aplicada
+SQL/MySQL · Python (Estruturas de Dados e Funções) · Estatística Aplicada
 
 <p align="center"><sub>✦ cristinecsoares@gmail.com ✦</sub></p>
