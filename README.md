@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Cristine Carvalho Soares" width="100%">
+  <img src="./banner-pb.svg" alt="Cristine Carvalho Soares" width="100%">
 </p>
 
 <p align="center">
